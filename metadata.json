@@ -1,0 +1,5 @@
+{
+  "name": "AI-Pi Turkish Data Collector Dashboard",
+  "description": "A web dashboard to monitor and visualize data collected by a Raspberry Pi-based AI agent that scrapes, analyzes, and stores Turkish web content using the Gemini API.",
+  "requestFramePermissions": []
+}
